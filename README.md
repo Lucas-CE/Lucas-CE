@@ -5,7 +5,7 @@ I'm a software engineer in Santiago, Chile. I build products with AI and [write 
 ## Things I've made
 
 - **[PDF Parity](https://github.com/Lucas-CE/pdf-parity)**: move a Java project from iText to OpenPDF with your AI coding agent, and compare every PDF page before and after.
-- **[Interview analysis](https://analisis-cualitativo-seven.vercel.app)**: an app that sorts through what people said in interviews and helps you make sense of it. In Spanish.
+- **[Qualithread](https://qualithread.lucascarrasco.cl)**: a free app to code and analyze interviews in your browser, an alternative to ATLAS.ti. In English and Spanish, and [open source](https://github.com/Lucas-CE/qualithread).
 
 ## Research and open source
 
